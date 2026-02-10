@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #rel{
+            border: 2px solid green;
+            width: 200px;
+            height: 200px;
+            position: relative;
+        }
+        #abs:hover{
+            position: absolute;
+            top: 10px;
+            right: 40px;
+            
+        }
+        #div1{
+            background-color: aqua;
+            height: 100vh;
+            width: 100%;
+        }
+        #div2{
+            background-color: yellowgreen;
+            position: sticky;
+            top: 1px;
+            width: 100%;
+        }
+        #div3{
+            background-color: violet;
+            display: block;
+            height: 100vh;
+            width: 100%;
+        }
+        #div4{
+            background-color: blue;
+            height: 100vh;
+            width: 100%;
+        }
+        #span{
+            background-color: yellow;
+            display: block;
+        }
+
+        #container{
+            background-color: aqua;
+            border: 2px solid blue;
+            display: grid;
+            grid-template-columns: 20% 50% auto;
+            grid-template-rows: 30% auto auto;
+        }
+
+        .grid-item1{
+            background-color: yellow;
+            border: 2px solid blue;
+            padding: 3px;
+            margin: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div id="rel">
+        <div id="abs">Absolute</div>
+    </div>
+
+    <div id="div1">Div1</div>
+    <div id="div2">Div2</div>
+    <div id="div3">Div3</div>
+    <div id="div4">Div4</div>
+
+    <span id="span">this is span section.</span>
+
+    <div id="container">
+        <div class="grid-item1">1</div>
+        <div class="grid-item1">2</div>
+        <div class="grid-item1">3</div>
+        <div class="grid-item1">4</div>
+        <div class="grid-item1">5</div>
+        <div class="grid-item1">6</div>
+        <div class="grid-item1">7</div>
+        <div class="grid-item1">8</div>
+        <div class="grid-item1">9</div>
+        <div class="grid-item1">10</div>
+        <div class="grid-item1">11</div>
+        <div class="grid-item1">12</div>
+    </div>
+    
+</body>
+</html>

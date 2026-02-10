@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Form Practice</h1>
+    <form action="" method="get" oninput="result.value = Number(a.value)+Number(b.value)">
+        <label for="uname">Enter Username:</label>
+        <input type="text" id="uname" name="Username">
+        <br>
+        <br>
+        <label for="password">Enter Password: </label>
+        <input type="password" id="pass" name="password" autofocus>
+        <br>
+        <br>
+        <label for="email">Enter Email Id: </label>
+        <input type="email" id="email" name="email id">
+        <br>
+        <br>
+
+        <p>Choose courses: </p>
+        <input type="radio" id="btech" name="course" value="b.tech">
+        <lable for="btech">B.tech</lable>
+
+        <input type="radio" id="bca" name="course" value="b.tech">
+        <lable for="bca">Bca</lable>
+
+        <input type="radio" id="mba" name="course" value="b.tech">
+        <lable for="mba">MBA</lable>
+
+        <p><input type="checkbox">are u <span>ready to </span>submit</p>
+        
+        <p>Choose State: </p>
+        <select name="State" id="State">
+            <option value="Punjab">Punjab</option>
+            <option value="Bihar" selected>Bihar</option>
+            <option value="Delhi">Delhi</option>
+        </select>
+
+        <input type="date" id="date" name="date">
+        <input type="time" id="time" name="time"> 
+        <br>
+        <label>Enter your URL: </label>
+        <input type="url" id="url" name="url">
+        <br>
+        <br>
+        <label>Contact: </label>
+        <input type="tel" id="tel" name="tel">
+        <br>
+        <br>
+        <label>Search: </label>
+        <input type="search">
+        <br>
+        <br>
+        <label>courses:</label>
+        <input list="courses">
+        <datalist id="courses">
+            <option>Btech</option>
+            <option>Bca</option>
+            <option>Mca</option>
+        </datalist>
+        <br>
+        <br>
+        <p>Addition of two number: </p>
+        <input type="number" name="a" id="a" value="0">
+        +
+        <input type="number" name="b" id="b" value="0">
+        =
+        <output name="result"></output>
+        <br>
+        <br>
+        <label>Range: </label>
+        <input type="range" id="range" name="range" min="0" max="20">
+        <br>
+        <input type="file" id="myFile" name="filename">
+        <input type="submit" name="submitbtn" name="submitbtn">
+        <input type="reset" name="resetbtn" name="resetbtn">
+        <input type="image" name="imagebtn" id="imagebtn" src="submit.jpg" width="100" height="100">
+        
+
+    </form>
+</body>
+</html>
